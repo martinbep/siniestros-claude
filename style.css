@@ -1,0 +1,170 @@
+/* style.css */
+body { 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    background-color: #f0f2f5; 
+    display: flex; 
+    justify-content: center; 
+    padding: 20px; 
+    margin: 0; 
+}
+
+.card { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1); 
+    width: 100%; 
+    max-width: 600px;
+    text-align: center; 
+}
+
+.hidden { 
+    display: none !important;
+}
+
+input, textarea, select { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 8px 0; 
+    border: 1px solid #ccc; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    font-size: 15px; 
+}
+
+textarea { 
+    height: 100px; 
+    resize: vertical; 
+}
+
+button { 
+    width: 100%; 
+    padding: 15px; 
+    background: #0056b3; 
+    color: white; 
+    border: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    margin-top: 15px; 
+    font-size: 16px; 
+}
+
+button:hover {
+    background: #004494;
+}
+
+.btn-secundario { 
+    background: #6c757d; 
+    margin-top: 8px; 
+}
+
+.btn-secundario:hover {
+    background: #5a6268;
+}
+
+.progress-bar { 
+    background: #e9ecef; 
+    height: 10px; 
+    border-radius: 5px; 
+    margin: 10px 0 20px;
+}
+
+#progress { 
+    background: #0056b3; 
+    height: 100%; 
+    border-radius: 5px; 
+    transition: width 0.4s ease; 
+}
+
+/* FIX: indicador de paso actual */
+.numero-paso {
+    font-size: 12px;
+    color: #6c757d;
+    margin: 4px 0 2px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+label { 
+    display: block; 
+    text-align: left; 
+    font-size: 13px; 
+    color: #495057; 
+    font-weight: bold; 
+    margin-top: 15px; 
+}
+
+.upload-group {
+    background: #f8f9fa;
+    padding: 15px;
+    border: 1px dashed #bbb;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.error { 
+    color: #d9534f; 
+    font-size: 14px; 
+    margin-top: 10px; 
+    text-align: left;
+    background: #fff5f5;
+    border: 1px solid #f5c6cb;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+/* FIX: pantalla de éxito */
+.exito-icono {
+    width: 70px;
+    height: 70px;
+    background: #28a745;
+    color: white;
+    font-size: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto 15px;
+}
+
+#pantalla-exito h2 {
+    color: #28a745;
+    margin-bottom: 5px;
+}
+
+/* FIX: modal de confirmación */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.modal-box h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    color: #212529;
+}
+
+.modal-box p {
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
